@@ -32,9 +32,9 @@ And render and update the instance: `input.render()` and `input.update()`
 ### TextEdit.update()
 - Gets keypresses and mouseclicks
 
-## TextEdit.colorSyntax(text)
+### TextEdit.colorSyntax(text)
  - *text* is a single line of text without a `\n`
  - This returns a list containing tuples of words and their respective syntax highlighted colors. Do not call this function.
 
-## TextEdit.resizeToDisplay()
+### TextEdit.resizeToDisplay()
  - The width and height of the inputbox automatically resize to fit the display surface.
