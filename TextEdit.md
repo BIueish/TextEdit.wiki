@@ -15,7 +15,7 @@ And render and update the instance: `input.render()` and `input.update()`
 
 - *x* and *y* are the top left corner of the rectangle that represents the inputbox these are by default 0, 0
 - *width* and *height* of the inputbox are by default 600, 600
-- *color* is the background color of the inputbox it is (0, 0, 0) by default
+- *color* is the background color of the inputbox it is (255, 255, 255) by default
 - *show* will change whether the input box is shown or not. It is `True` by default.
 - *focus* = `True` will take in input, otherwise it will not. It is `True` by default
 - *text* is a list of strings representing the text to be displayed. `\n` should be truncated. This is `None` by default
